@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-assistant"
+version = "0.1.0"
+description = "Modular research assistant built on LangGraph"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-openai",
+    "langchain-community",
+    "langgraph",
+    "langchain-tavily",
+    "tavily-python",
+    "wikipedia",
+    "python-dotenv",
+    "loguru",
+    "pydantic",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.setuptools.packages.find]
+include = ["research_assistant*"]
